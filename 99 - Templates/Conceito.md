@@ -2,6 +2,7 @@
 tags:
   - 
 tipo: conceito
+status: em-estudo
 criado: {{date}}
 ---
 
